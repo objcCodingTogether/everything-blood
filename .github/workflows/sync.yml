@@ -1,0 +1,7 @@
+  push:
+    branches:
+      - main
+    paths:
+      - 'projects.json'
+      - 'build_readme.py'
+
