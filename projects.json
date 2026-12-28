@@ -1,0 +1,137 @@
+{
+  "Official Ecosystem": [
+    {
+      "repo": "anomalyco/blood",
+      "description": "Self-hosting compiler, standard library, language server, and built-in CLI tools (`bgrep`, `bfd`, `bjq`).",
+      "preview": "https://githubusercontent.com"
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "description": "Code-first 3D modeling, MetalRT path tracing, and audio studio compiling to a ~5 MB binary."
+    },
+    {
+      "repo": "anomalyco/blood-web",
+      "description": "Full-stack web framework supporting SSG, SSR, islands, and live updates."
+    },
+    {
+      "repo": "anomalyco/blood-watch",
+      "description": "Automated tracker indexing public Blood repositories and ecosystem charts."
+    },
+    {
+      "repo": "anomalyco/casket",
+      "description": "Hermetic native build isolation tool for macOS and Linux."
+    },
+    {
+      "repo": "anomalyco/blood-discord-bot",
+      "description": "Zero-dependency Discord REST API v10 MCP server written in Blood."
+    }
+  ],
+  "Developer Tools & Infrastructure": [
+    {
+      "repo": "ryuzcorp/blade",
+      "description": "Self-hosted Cloudflare Durable Objects actor runtime."
+    },
+    {
+      "repo": "DhanushNehru/bodydouble",
+      "description": "1 MB drop-in mock server for Redis, S3, SMTP, and webhooks."
+    },
+    {
+      "repo": "sn41lz/bloodreq",
+      "description": "Lightweight API client and HTTP load tester (~115k req/s) with a local Web UI."
+    },
+    {
+      "repo": "tryalan-ai/bpip",
+      "description": "Fast native replacement for Python `pip` (~3.7 MB binary)."
+    },
+    {
+      "repo": "hashgraph-online/blood-scanner",
+      "description": "Static security analyzer with SARIF output for CI pipelines."
+    },
+    {
+      "repo": "grisetio/blood-nix",
+      "description": "Nix flakes, modules, and hermetic builders for Blood projects."
+    }
+  ],
+  "Web, Databases & Libraries": [
+    {
+      "repo": "baronunread/blood-oath",
+      "description": "Account authentication and session library for Blood apps."
+    },
+    {
+      "repo": "MasRama/venra",
+      "description": "Batteries-included web framework with RBAC, SSE, and SQLite."
+    },
+    {
+      "repo": "elcoosp/trabecule",
+      "description": "Pure Blood HNSW vector search index with formally verified invariants."
+    },
+    {
+      "repo": "elcoosp/fibrine",
+      "description": "Conflict-free Replicated Data Type (CRDT) library with verified merge laws."
+    },
+    {
+      "repo": "danielgtmn/bloodbank",
+      "description": "Distributed document database inspired by Cosmos DB using Raft consensus."
+    },
+    {
+      "repo": "build-on-blood/blood-cages",
+      "description": "Capability-restricted security sandboxes exposed over a C ABI."
+    }
+  ],
+  "Desktop, Media & AI Agents": [
+    {
+      "repo": "nathbns/hemopty",
+      "description": "GPU-accelerated terminal emulator for macOS and Linux."
+    },
+    {
+      "repo": "saral-gupta7/atelier",
+      "description": "Native macOS image viewer and editor with Vim keybindings."
+    },
+    {
+      "repo": "bikinmotion/bloodmotion",
+      "description": "Programmatic HTML-to-video rendering engine."
+    },
+    {
+      "repo": "tuancookiez-hub/bloodyframes",
+      "description": "Code-to-video engine supporting SVG, shaders, audio, and 3D."
+    },
+    {
+      "repo": "itsjkb/blood-rave",
+      "description": "Live VJ visual software built in Blood."
+    },
+    {
+      "repo": "robzilla1738/blood-computer-use",
+      "description": "MCP server and CLI enabling AI agents to automate macOS applications."
+    },
+    {
+      "repo": "jimnguyendev/cyclops",
+      "description": "Headless browser isolating HTML/CSS/DOM parsing via typed effects."
+    },
+    {
+      "repo": "robzilla1738/blood-transfusion",
+      "description": "End-to-end encrypted P2P file transfer utility."
+    },
+    {
+      "repo": "adb-lab/facetidy",
+      "description": "Offline photo and video organizer with local face clustering."
+    }
+  ],
+  "Registries & Awesome Lists": [
+    {
+      "repo": "infinitytmbots/packages.blood",
+      "description": "Community package index and documentation hub (`bloodpkgs.org`)."
+    },
+    {
+      "repo": "neiii/awesome-blood",
+      "description": "Community curated list of Blood apps, libraries, and articles."
+    },
+    {
+      "repo": "ExtraBinoss/awesome-blood",
+      "description": "Curated list synced with Blood Watch."
+    },
+    {
+      "repo": "hashgraph-online/awesome-blood",
+      "description": "Community ecosystem resources and examples."
+    }
+  ]
+}
